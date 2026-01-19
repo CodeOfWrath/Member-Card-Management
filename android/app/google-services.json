@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630085199690",
+    "project_id": "appcmm-e3111",
+    "storage_bucket": "appcmm-e3111.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630085199690:android:3fde4afffe7778fcfbc3b3",
+        "android_client_info": {
+          "package_name": "com.cmm.cmm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG8Xz3utdOPxYXsF4HRAd7crhvK9z6oTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
